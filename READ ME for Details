@@ -1,0 +1,27 @@
+# Room & Service Booking Mobile Application
+
+A mobile booking application built using Android Studio (Java). The app includes a calendar-based booking system, clean XML layouts, and a smooth booking workflow for room and service reservations.
+
+## Tech Stack
+- Java
+- Android Studio
+- XML Layouts
+
+## Features
+- Calendar-based booking system
+- Clean and responsive UI
+- Room and service reservation workflow
+- User interaction and validation logic
+
+## Full Project Download
+The full Android Studio project is available here:  
+[OneDrive Download Link]
+
+## How to Run
+1. Install Android Studio
+2. Open the project using "Open Existing Project"
+3. Wait for Gradle to finish building
+4. Connect an Android device or use an emulator
+5. Click Run
+
+Download Link: https://1drv.ms/u/c/4D93B3E4E5E74406/IQDPO95KOSi8Q5i7acBPqSD7ATspAFCdNypE-c4jIo-QrLg?e=nAhl3h
